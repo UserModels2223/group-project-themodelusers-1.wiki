@@ -1,0 +1,6 @@
+Wiki Entry 1, 8/09/2022
+Team Name: TheModelUsers
+Group members: 
+1. Jelle Deelstra
+2. Leonidas Zotos
+3. Luka 
