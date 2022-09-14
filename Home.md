@@ -6,7 +6,7 @@ Group members:
 4. Amitoj Battu
 
 
-Learning items: Countries & Capitals
+## Learning items: Countries & Capitals
 
 - Main idea: Spellcheck -> threshold for correctness ## Variable 1
 
@@ -15,7 +15,14 @@ Learning items: Countries & Capitals
 - Idea 2: When spelling is wrong -> show correct word and ask users to type it out  ## Variable 2
 - Final check must be correct
 
-To-do:
+## Experiment design
+
+Group 1: Default slim stampen 
+Group 2: Slim stampen with activation reinforcement based on distance to correct answer
+Group 3: Default slim stampen with Coloured letters for correctness
+Group 4: Slim stampen with modified activation + coloured letters
+
+## To-do:
 
 - Design spellcheck -> look at the spellcheck from word module (python)
 - Distance to right answer -> 0-1
