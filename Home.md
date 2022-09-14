@@ -7,6 +7,9 @@ Group members:
 4. Amitoj Battu
 
 
-- Spellcheck
-- Semantic relations
+Learning items: Countries & Capitals
+
+- Spellcheck -> threshold for correctness
+- Don't show percentage correct to user
 - 
+
