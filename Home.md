@@ -11,6 +11,7 @@ Learning items: Countries & Capitals
 
 - Spellcheck -> threshold for correctness ## Variable 1
 - Don't show percentage correct to user
+- Show the correctness of the word using colours -> (Green = correct letter correct place, Yellow = correct letter wrong place, Red = wrong letter) ## Variable 2
 - When spelling is wrong -> show correct word and ask users to type it out  ## Variable 2
 - Final check must be correct
 
