@@ -9,7 +9,14 @@ Group members:
 
 Learning items: Countries & Capitals
 
-- Spellcheck -> threshold for correctness
+- Spellcheck -> threshold for correctness ## Variable 1
 - Don't show percentage correct to user
-- 
+- When spelling is wrong -> show correct word and ask users to type it out  ## Variable 2
+- Final check must be correct
 
+To-do:
+
+- Design spellcheck -> look at the spellcheck from word module (python)
+- Distance to right answer -> 0-1
+- Base the positive reinforcement of the activation on the distance
+- 
