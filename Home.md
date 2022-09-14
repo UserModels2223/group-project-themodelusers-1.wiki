@@ -30,3 +30,4 @@ Group 4: Slim stampen with modified activation + coloured letters
 - Distance to right answer -> 0-1
 - Base the positive reinforcement of the activation on the distance
 - Design user interface with colours for correct/incorrect letters
+- Design an experiment in opensesame and save data in useful format
