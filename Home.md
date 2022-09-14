@@ -17,9 +17,12 @@
 
 ## Experiment design
 
-Group 1: Default slim stampen 
+Group 1: Default slim stampen
+
 Group 2: Slim stampen with activation reinforcement based on distance to correct answer
+
 Group 3: Default slim stampen with Coloured letters for correctness
+
 Group 4: Slim stampen with modified activation + coloured letters
 
 ## To-do:
