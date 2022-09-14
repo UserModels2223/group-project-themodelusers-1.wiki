@@ -12,8 +12,7 @@
 
 - Idea 1: Show the correctness of the word using colours -> (Green = correct letter correct place, Yellow = correct letter wrong place, Red = wrong letter) ## Variable 2
 
-- Idea 2: When spelling is wrong -> show correct word and ask users to type it out  ## Variable 2
-- Final check must be correct
+- Final check must be correct -> user must have typed the exact correct answer at least once before it is seen as completely learned and not presented again
 
 ## Experiment design
 
