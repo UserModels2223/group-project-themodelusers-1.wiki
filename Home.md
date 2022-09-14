@@ -12,6 +12,9 @@
 
 - Idea 1: Show the correctness of the word using colours -> (Green = correct letter correct place, Yellow = correct letter wrong place, Red = wrong letter) ## Variable 2
 
+source: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1469-8986.1974.tb01127.x 
+source: https://psycnet.apa.org/doiLanding?doi=10.1037%2F0278-7393.31.1.3
+
 - Final check must be correct -> user must have typed the exact correct answer at least once before it is seen as completely learned and not presented again
 
 ## Experiment design
