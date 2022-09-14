@@ -1,5 +1,5 @@
-Team Name: TheModelUsers
-Group members: 
+## Team Name: TheModelUsers
+### Group members: 
 1. Jelle Deelstra
 2. Leonidas Zotos
 3. Luka Franssen
