@@ -38,8 +38,6 @@ Group 4: Slim stampen with modified activation + coloured letters
 - Design an experiment in opensesame and save data in useful format
 
 ## Sources:
-
-## Sources:
 * Why Colour coded feedback is good: https://arrow.tudublin.ie/ijap/vol9/iss1/2/
 * Pass/fail grading leads to self-regulated learning: https://link.springer.com/article/10.1007/s10459-009-9211-1
 * Influence of Pass/Fail and Discretionary Grading on Learning: https://sherrimelrosepublications.pressbooks.com/chapter/pass-fail-and-discretionary-grading-a-snapshot-of-their-influences-on-learning/
