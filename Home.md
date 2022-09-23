@@ -27,7 +27,7 @@ Group 4: Slim stampen with modified activation + coloured letters
 
 ## To-do:
 
-- Distance to right answer -> 0-1 -> Levenshtein Distance
+- Distance to right answer -> 0-1 -> Levenshtein Distance (https://stackoverflow.com/questions/45783385/normalizing-the-edit-distance)
 - Base the positive reinforcement of the activation on the distance -> Levenshtein Distance & convert it to range(0,1)
 - Design user interface with colours for correct/incorrect letters
 - Design an experiment in opensesame and save data in useful format
