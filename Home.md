@@ -38,3 +38,4 @@ Group 4: Slim stampen with modified activation + coloured letters
 * Pass/fail grading leads to self-regulated learning: https://link.springer.com/article/10.1007/s10459-009-9211-1
 * Influence of Pass/Fail and Discretionary Grading on Learning: https://sherrimelrosepublications.pressbooks.com/chapter/pass-fail-and-discretionary-grading-a-snapshot-of-their-influences-on-learning/
 * Performance based feedback increases dopamine output: https://www.emerald.com/insight/content/doi/10.1108/S0749-742320160000019015/full/html
+* General feedback improves learning: https://psycnet.apa.org/doiLanding?doi=10.1037%2F0278-7393.31.1.3
