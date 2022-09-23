@@ -11,6 +11,7 @@
 - Main idea: Using continuous instead of binary feedback. We are trying this in two different ways; in the back-end by updating the activation of items in memory and on the front-en by giving continuous instead of binary feedback for answers.
 
 - Sub idea 1: Show the correctness of the word using colours -> (Green = correct letter correct place, Yellow = correct letter wrong place, Red = wrong letter) -> Variable 1
+![Wordle feedback](https://www.gannett-cdn.com/presto/2022/01/07/USAT/138e4a71-4d3c-47e0-a514-1c41145ae8cc-Screenshot_2022-01-07_142746.png?crop=498,281,x0,y93&width=500)
 
 - Sub idea 2: Update the activation function using by incorporating the normalized Levenshtein Distance. -> Variable 2
 
