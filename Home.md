@@ -30,6 +30,9 @@ Condition 4: Slim stampen with modified activation reinforcement + coloured lett
 Expected number of subjects: 12. Subjects will perform a 20-minute study session where they will study countries and their capitals. The interface and the mechanism for presenting study items will be dependent of the condition the subject is in. We will measure how many words subjects were able to learn at the end of the 20 minute session, a word is seen as learned when the lower boundary of the activation function is above a certain threshold. The average number of words learned will be compared between conditions, we are particularly interested in comparing condition 1 to condition 2 and 3. Condition 4 is added in case both modifications turn out to have a positive effect on learning.
 
 ### Expectations
+We expect subjects in condition 3 to be able to learn more words per study session than subjects in condition 1 because motivation is higher for subjects in condition 3. For partially correct answers, the feedback from default SlimStampen could stimulate the motivation of learners less than gradual feedback using colours due to the visualization of progress (**add source**).
+
+We expect subjects in condition 2 to also be able to learn more words per study session than subjects in condition 1 because we believe that due to spreading activation, partially correct answers also reinforce retention of items after they are fully learned. Therefore, the more gradual reinforcement of the activation of items by using a continuous value for correctness better reflects the real world memory system than using a binary value for correctness. 
 
 ## To-do:
 
