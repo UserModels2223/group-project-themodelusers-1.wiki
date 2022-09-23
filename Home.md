@@ -14,15 +14,20 @@
 
 - Sub idea 2: Update the activation function using by incorporating the normalized Levenshtein Distance. -> Variable 2
 
-## Experiment design
+## Experimental design
 
-Group 1: Default slim stampen
+Condition 1: Default slim stampen
 
-Group 2: Slim stampen with activation reinforcement based on distance to correct answer
+Condition 2: Slim stampen with activation reinforcement based on distance to correct answer
 
-Group 3: Default slim stampen with Coloured letters for correctness
+Condition 3: Default slim stampen with Coloured letters for correctness
 
-Group 4: Slim stampen with modified activation + coloured letters
+Condition 4: Slim stampen with modified activation reinforcement + coloured letters ->_ OPTIONAL? What do you guys think?_
+
+### Methods
+Expected number of subjects: 12. Subjects will perform a 20-minute study session where they will study countries and their capitals. The interface and the mechanism for presenting study items will be dependent of the condition the subject is in. We will measure how many words subjects were able to learn at the end of the 20 minute session, a word is seen as learned when the lower boundary of the activation function is above a certain threshold. The average number of words learned will be compared between conditions, we are particularly interested in comparing condition 1 to condition 2 and 3. Condition 4 is added in case both modifications turn out to have a positive effect on learning.
+
+### Expectations
 
 ## To-do:
 
