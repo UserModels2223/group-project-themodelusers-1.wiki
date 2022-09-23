@@ -6,7 +6,7 @@
 4. Amitoj Battu
 
 
-## Learning items: Countries & Capitals
+## Idea (modifications to SlimStampen)
 
 - Main idea: Using continuous instead of binary feedback. We are trying this in two different ways; in the back-end by updating the activation of items in memory and on the front-en by giving continuous instead of binary feedback for answers.
 
@@ -15,6 +15,8 @@
 - Sub idea 2: Update the activation function using by incorporating the normalized Levenshtein Distance. -> Variable 2
 
 ## Experimental design
+
+Learning items: Countries & Capitals
 
 Condition 1: Default slim stampen
 
