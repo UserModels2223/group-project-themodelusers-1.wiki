@@ -41,7 +41,7 @@ We expect subjects in condition 2 to also be able to learn more words per study 
 - Base the positive reinforcement of the activation on the distance -> Levenshtein Distance & convert it to range(0,1) -> Leo
 - Design user interface with colours for correct/incorrect letters -> Battu
 - Design an experiment in opensesame and save data in useful format -> Luca 
-- Define measurements & expectations of experiment -> Jelle
+- Define measurements & expectations of experiment -> Jelle - Done
 
 ## Sources:
 * Why Colour coded feedback is good: https://arrow.tudublin.ie/ijap/vol9/iss1/2/
