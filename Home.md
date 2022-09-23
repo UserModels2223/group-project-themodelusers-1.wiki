@@ -20,9 +20,9 @@ Learning items: Countries & Capitals
 
 Condition 1: Default slim stampen
 
-Condition 2: Slim stampen with activation reinforcement based on distance to correct answer
+Condition 2: Slim stampen with activation reinforcement based on a continuous value for correctness. This value will be the distance to the correct answer as measured by the normalized Levenshtein Distance. In this condition, subjects an item can only be seen as fully learned when the final answer was 100% correct.
 
-Condition 3: Default slim stampen with Coloured letters for correctness
+Condition 3: Default slim stampen with Coloured letters that reflect the (partial) correctness of items. 
 
 Condition 4: Slim stampen with modified activation reinforcement + coloured letters ->_ OPTIONAL? What do you guys think?_
 
