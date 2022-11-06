@@ -41,6 +41,6 @@ We expect subjects in condition 2 to also be able to learn more words per study 
 * Influence of Pass/Fail and Discretionary Grading on Learning: https://sherrimelrosepublications.pressbooks.com/chapter/pass-fail-and-discretionary-grading-a-snapshot-of-their-influences-on-learning/
 * Performance based feedback increases dopamine output: https://www.emerald.com/insight/content/doi/10.1108/S0749-742320160000019015/full/html
 * General feedback improves learning: https://psycnet.apa.org/doiLanding?doi=10.1037%2F0278-7393.31.1.3
-
-source: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1469-8986.1974.tb01127.x 
-source: https://psycnet.apa.org/doiLanding?doi=10.1037%2F0278-7393.31.1.3
+* Effects of Intrinsic Motivation on Feedback Processing During Learning: https://www.researchgate.net/publication/279302578_Effects_of_Intrinsic_Motivation_on_Feedback_Processing_During_Learning
+* When Does Feedback Facilitate Learning of Words?: https://www.yorku.ca/ncepeda/publications/PCWR2005.pdf
+* Feedback and sentence learning: https://www.sciencedirect.com/science/article/abs/pii/S0022537171800889
