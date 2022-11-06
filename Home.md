@@ -35,14 +35,6 @@ We expect subjects in condition 3 to be able to learn more words per study sessi
 
 We expect subjects in condition 2 to also be able to learn more words per study session than subjects in condition 1 because we believe that due to spreading activation, partially correct answers also reinforce retention of items after they are fully learned. Therefore, the more gradual reinforcement of the activation of items by using a continuous value for correctness better reflects the real world memory system than using a binary value for correctness. 
 
-## To-do:
-
-- Distance to right answer -> 0-1 -> Levenshtein Distance (https://stackoverflow.com/questions/45783385/normalizing-the-edit-distance) -> Leo
-- Base the positive reinforcement of the activation on the distance -> Levenshtein Distance & convert it to range(0,1) -> Leo
-- Design user interface with colours for correct/incorrect letters -> Battu
-- Design an experiment in opensesame and save data in useful format -> Luca 
-- Define measurements & expectations of experiment -> Jelle - Done
-
 ## Sources:
 * Why Colour coded feedback is good: https://arrow.tudublin.ie/ijap/vol9/iss1/2/
 * Pass/fail grading leads to self-regulated learning: https://link.springer.com/article/10.1007/s10459-009-9211-1
